@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baderegeln / Swimming Rules / Règles de baignade</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #f0f4f8;
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 2rem 1rem;
+  }
+  .container { width: 100%; max-width: 460px; }
+  .header { text-align: center; margin-bottom: 1.75rem; }
+  .icon-wrap {
+    width: 72px; height: 72px; border-radius: 50%;
+    background: #1a7abf; display: flex; align-items: center;
+    justify-content: center; margin: 0 auto 1rem;
+  }
+  .icon-wrap svg { width: 36px; height: 36px; fill: white; }
+  h1 { font-size: 1.3rem; font-weight: 700; color: #1a2e3b; margin-bottom: 4px; }
+  .subtitle { font-size: 0.9rem; color: #5a7080; }
+  .lang-list { display: flex; flex-direction: column; gap: 8px; }
+  .lang-btn {
+    display: flex; align-items: center; gap: 14px;
+    padding: 14px 16px;
+    background: white;
+    border: 1.5px solid #dde5ec;
+    border-radius: 14px;
+    cursor: pointer;
+    text-align: left;
+    width: 100%;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.15s, background 0.15s, transform 0.1s;
+  }
+  .lang-btn:hover { background: #f0f7ff; border-color: #1a7abf; }
+  .lang-btn:active { transform: scale(0.98); }
+  .flag { font-size: 2rem; width: 38px; text-align: center; flex-shrink: 0; line-height: 1; }
+  .lang-info { flex: 1; }
+  .lang-name { font-size: 1rem; font-weight: 600; color: #1a2e3b; }
+  .lang-native { font-size: 0.8rem; color: #7a9ab0; margin-top: 1px; }
+  .arrow { color: #b0c8d8; font-size: 1.2rem; flex-shrink: 0; }
+  .footer { text-align: center; margin-top: 1.5rem; font-size: 0.75rem; color: #9ab0be; }
+  .footer img { width: 28px; vertical-align: middle; margin-right: 6px; opacity: 0.6; }
+
+  /* RTL support for Arabic/Dari */
+  .rtl .lang-info { direction: rtl; text-align: right; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="icon-wrap">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0M6 3l2 4M18 3l-2 4" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+    <h1>Baderegeln · Swimming Rules</h1>
+    <p class="subtitle">Wählen Sie Ihre Sprache &nbsp;·&nbsp; Choose your language</p>
+  </div>
+
+  <div class="lang-list" role="list">
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4__DE.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🇩🇪</span>
+      <div class="lang-info">
+        <div class="lang-name">Deutsch</div>
+        <div class="lang-native">Allemand · German</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4_französisch.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🇫🇷</span>
+      <div class="lang-info">
+        <div class="lang-name">Français</div>
+        <div class="lang-native">Französisch · French</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4_englisch.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🇬🇧</span>
+      <div class="lang-info">
+        <div class="lang-name">English</div>
+        <div class="lang-native">Englisch · Anglais</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4_italienisch.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🇮🇹</span>
+      <div class="lang-info">
+        <div class="lang-name">Italiano</div>
+        <div class="lang-native">Italienisch · Italian</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4__türkisch.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🇹🇷</span>
+      <div class="lang-info">
+        <div class="lang-name">Türkçe</div>
+        <div class="lang-native">Türkisch · Turkish</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4__russisch.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🇷🇺</span>
+      <div class="lang-info">
+        <div class="lang-name">Русский</div>
+        <div class="lang-native">Russisch · Russian</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4__ukrainisch.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🇺🇦</span>
+      <div class="lang-info">
+        <div class="lang-name">Українська</div>
+        <div class="lang-native">Ukrainisch · Ukrainian</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4__arabisch.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🇸🇦</span>
+      <div class="lang-info rtl">
+        <div class="lang-name">العربية</div>
+        <div class="lang-native">Arabisch · Arabic</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4__dari.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🇦🇫</span>
+      <div class="lang-info rtl">
+        <div class="lang-name">دری</div>
+        <div class="lang-native">Dari · Dari</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4__kumanci.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🌍</span>
+      <div class="lang-info">
+        <div class="lang-name">Kurmancî</div>
+        <div class="lang-native">Kurdisch (Kurmandschi) · Kurdish</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4__tamilisch.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🇱🇰</span>
+      <div class="lang-info">
+        <div class="lang-name">தமிழ்</div>
+        <div class="lang-native">Tamilisch · Tamil</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4__tigrinja.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🇪🇷</span>
+      <div class="lang-info">
+        <div class="lang-name">ትግርኛ</div>
+        <div class="lang-native">Tigrinya · Tigrinien</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="lang-btn" href="SEM_Baderegeln_A4__georgisch.pdf" target="_blank" rel="noopener" role="listitem">
+      <span class="flag">🇬🇪</span>
+      <div class="lang-info">
+        <div class="lang-name">ქართული</div>
+        <div class="lang-native">Georgisch · Georgian</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+  </div>
+
+  <p class="footer">Staatssekretariat für Migration SEM &nbsp;·&nbsp; Confédération suisse</p>
+</div>
+</body>
+</html>
